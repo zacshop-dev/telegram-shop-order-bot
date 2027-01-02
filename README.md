@@ -13,4 +13,4 @@ A Python (`python-telegram-bot`) demo bot for small shops to automate customer o
 3. Run `python bot.py`.
 
 ## Need a custom bot for your shop?
-DM me on Telegram: [https://t.me/zacshop_dev]
+DM me on Telegram: [https://t.me/tapflow_helper]
